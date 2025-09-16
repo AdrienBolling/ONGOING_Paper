@@ -1,0 +1,16 @@
+[project]
+name = "ongoing-paper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.6",
+    "notebook>=7.4.5",
+    "ongoing",
+    "pandas>=2.3.2",
+    "prince>=0.16.1",
+]
+
+[tool.uv.sources]
+ongoing = { git = "https://github.com/AdrienBolling/ONGOING.git" }
